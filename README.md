@@ -1,48 +1,92 @@
 # Data Structures and Algorithms in C++
 
-A collection of C++ implementations of fundamental data structures, algorithms, and problem-solving techniques.
+A structured collection of C++ programs covering fundamental data structures, algorithms, tree operations, and expression conversion.
 
-## 📚 Topics Covered
+This repository documents my learning and implementation of core Data Structures and Algorithms concepts.
 
-- **Sorting Algorithms:** Sorting techniques and their implementations.
-- **Searching:** Searching algorithms.
-- **Linked Lists:** Basic linked list operations.
-- **Stacks and Queues:** Fundamental linear data structures.
-- **Trees:** Tree data structures and operations.
-- **Algorithms:** Programming problems and algorithmic techniques.
+## 📂 Repository Structure
 
-## 🛠️ Technologies
+| Directory | Topics |
+|---|---|
+| `01_Sorting` | Bubble Sort, Insertion Sort, Selection Sort |
+| `03_Linked_Lists` | Doubly Linked Lists and operations |
+| `04_Stacks` | Stack using arrays, linked lists and recursion |
+| `05_Queues` | Circular Queue using arrays |
+| `06_Trees` | Binary Search Trees and tree traversals |
+| `07_Expression_Conversion` | Infix to Postfix and Infix to Prefix |
+| `08_Other_Programs` | Array operations and frequency calculation |
 
-- Language: C++
+## 💻 Technologies
+
+- Programming Language: C++
 - Compiler: GCC / G++
-- Standard: C++11 or later
+- Development Environment: VS Code / Visual Studio
 
-## ▶️ How to Run
+## ▶️ How to Compile and Run
 
-Compile a program using:
+Compile an individual program:
 
 ```bash
 g++ filename.cpp -o output
 ```
 
-Run on Linux/macOS:
+Run on Windows:
+
+```bash
+.\output.exe
+```
+
+Run on Linux:
 
 ```bash
 ./output
 ```
 
-Run on Windows:
+## 📖 Topics Covered
 
-```bash
-output.exe
-```
+### Sorting
+- Bubble Sort
+- Insertion Sort
+- Selection Sort
 
-## 🎯 Objective
+### Linked Lists
+- Doubly Linked List
+- Linked List Operations
+- Menu-driven Implementation
 
-To strengthen programming fundamentals, understand data structures, and develop efficient problem-solving skills.
+### Stacks
+- Stack Using Array
+- Stack Using Linked List
+- Stack Reversal
+
+### Queues
+- Circular Queue Using Array
+
+### Trees
+- Binary Search Tree Insertion and Search
+- Minimum and Maximum Value in BST
+- Tree Height
+- Postorder Traversal
+- Level Order Traversal
+- Subtree Swapping
+
+### Expression Conversion
+- Infix to Postfix
+- Infix to Prefix
+
+## 🎯 Objectives
+
+- Strengthen programming fundamentals.
+- Understand data structures through implementation.
+- Practice algorithmic problem-solving.
+- Improve C++ programming skills.
 
 ## 👨‍💻 Author
 
-Pranab Rai
+**Pranab Rai**
 
 GitHub: [@pranabrai07](https://github.com/pranabrai07)
+
+---
+
+This repository is continuously being improved as part of my Computer Science learning journey.
